@@ -17,3 +17,5 @@ Paragraphs, lists, and tables
 ## HTML vs XHTML
 ![Screenshot 2023-06-06 at 12 35 49 PM](https://github.com/JangoBoogaloo/WebDev/assets/1152134/48f377ce-1968-47e9-9162-e4024d48b999)
 
+![Screenshot 2023-06-06 at 12 36 52 PM](https://github.com/JangoBoogaloo/WebDev/assets/1152134/377858f3-778d-4ce0-b1eb-586da66a8d19)
+
