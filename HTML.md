@@ -2,3 +2,6 @@
 
 ## HTML elements
 Paragraphs, lists, and tables
+
+## HTML5 Objectives
+* a single language which can be written in HTML or XML syntax
