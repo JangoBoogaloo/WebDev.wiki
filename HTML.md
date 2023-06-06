@@ -13,3 +13,7 @@ Paragraphs, lists, and tables
 ## HTML5 Features
 
 ## HTML DOM (document object model) tree
+
+## HTML vs XHTML
+![Screenshot 2023-06-06 at 12 35 49 PM](https://github.com/JangoBoogaloo/WebDev/assets/1152134/48f377ce-1968-47e9-9162-e4024d48b999)
+
