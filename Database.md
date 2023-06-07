@@ -28,3 +28,9 @@ Structured Query Language
 
 ## RDBMS use case
 * Online transaction processing OLTP: large number of user, high rate, frequent query, fast response time
+* Data warehouse (online analytical processing), business intelligence
+* IoT Solution
+
+## RDBMS Limits
+* semi-structured or unstructured data
+* migration between 2 RDBMS: identical schemas and data types
