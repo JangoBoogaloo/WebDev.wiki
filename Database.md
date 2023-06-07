@@ -25,3 +25,6 @@ Structured Query Language
 * minimize data redundancy
 * ease of backup and disaster recovery
 * ACID compliant: Atomicity, Consistency, Isolation, and Durability
+
+## RDBMS use case
+* Online transaction processing OLTP
