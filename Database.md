@@ -18,3 +18,10 @@ Structured Query Language
 * select
 * update
 * delete
+
+## Advantages of Relational Database
+* join tables to create meaningful info
+* flexible to make changes while DB in use
+* minimize data redundancy
+* ease of backup and disaster recovery
+* ACID compliant: Atomicity, Consistency, Isolation, and Durability
