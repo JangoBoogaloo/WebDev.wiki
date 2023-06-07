@@ -11,3 +11,10 @@ software to manage database
 
 ## SQL
 Structured Query Language
+
+### Basic Commands
+* Create table
+* insert
+* select
+* update
+* delete
