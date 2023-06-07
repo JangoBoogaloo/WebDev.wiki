@@ -27,4 +27,4 @@ Structured Query Language
 * ACID compliant: Atomicity, Consistency, Isolation, and Durability
 
 ## RDBMS use case
-* Online transaction processing OLTP
+* Online transaction processing OLTP: large number of user, high rate
