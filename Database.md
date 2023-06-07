@@ -34,3 +34,4 @@ Structured Query Language
 ## RDBMS Limits
 * semi-structured or unstructured data
 * migration between 2 RDBMS: identical schemas and data types
+* Enter value greater than length limit of a data field results in loss of information
